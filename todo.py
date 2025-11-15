@@ -1,4 +1,4 @@
-#To-do app
+#To-do app 
 
 def leer_tareas():
     try:
@@ -39,7 +39,7 @@ def completar_tareas(tareas):
     ver_tareas(tareas)
     if tareas:
         try:
-            num = int(input("Numero de tarea a completar: "))
+            num = int(input("Numero de tarea completada: "))
             if 1 <= num <= len(tareas):
                 tarea = tareas.pop(num - 1)
                 print(f"Tarea '´{tarea}' completada.")
